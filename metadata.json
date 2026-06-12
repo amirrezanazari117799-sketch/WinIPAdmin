@@ -1,0 +1,6 @@
+{
+  "name": "WinIP Admin",
+  "description": "All-in-one network analysis toolkit and V2Ray proxy custom parser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
